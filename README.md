@@ -42,31 +42,38 @@ Assess the technical profitability of the portfolio and answer:
 ## Repository Structure
 
 ```text
-analisis-siniestralidad-automotor-sql/
+motor_insurance_claims_analysis_sql/
 ├── data/
 │   └── CSV files used to build the database
 ├── sql/
 │   └── SQL queries used in the analysis
-├── Analisis_Siniestralidad_Automotor_SQL.pdf
+├── motor_insurance_claims_analysis_sql.pdf
 └── README.md
+```
 
-## ▶How to run
-1. Import the CSV files into a database (MySQL recommended)  
-2. Execute the queries in the `sql/` folder  
+---
+
+## How to run
+
+1. Import the CSV files into a database (MySQL recommended)
+2. Execute the queries in the `sql` folder
 
 ---
 
 ## Full Report
-The complete analysis can be found in:  
-`Analisis_Siniestralidad_Automotor_SQL.pdf`
+
+The complete analysis can be found in:
+`motor_insurance_claims_analysis_sql.pdf`
 
 ---
 
 ## Next Step
-Python version in progress:  
+
+Python version in progress:
 **Motor Insurance Claims Analysis REBOOT (Python)**
 
 ---
 
 ## Note
+
 The dataset is simulated and was generated for educational purposes.
